@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Portofolio</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <!--dashboard-->
+    <nav>
+        <div class="wrapper">
+            <div class="logo">
+                <a href="#about">
+                    <img src="images/logo.png" alt="Logo SBETV">
+                </a>                
+            </div>
+            <div class="menu">
+                <ul>
+                    <li><a href="#statistic">Pengikut</a></li>
+                    <li><a href="#sosmed">Sosial Media</a></li>
+                    <li><a href="#about">Tentang Saya</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!--jumbotron-->
+    <header>
+        <div class="header-opacity"></div>
+        <div class="header-jumbotron">
+            <h4>SBETV</h4>
+            <h5>Berekspresi Bersama <br />Belajar Bersama</h5>
+            <p>Mulai ekspresikan idemu disini dengan belajar bersama kita</p>
+            <a href="" class="button button-xl">Bergabung Sekarang</a>
+        </div>
+    </header>
+
+    <!--Statistik-->
+    <section id="statistic">
+        <div class="wrapper">
+            <div>
+                <p><i class="fa-brands fa-tiktok"></i>50+</p>
+                <small>Followers</small>
+            </div>
+            <div>
+                <p><i class="fa-brands fa-instagram"></i>900+</p>
+                <small>Followers</small>
+            </div>
+            <div>
+                <p><i class="fa-brands fa-youtube"></i>150+</p>
+                <small>Subscriber</small>
+            </div>
+        </div>
+    </section>
+
+    <!--Sosmed-->
+    <section id="sosmed">
+        <div class="wrapper">
+            <h4><span>Sosial Media</span> Kita</h4>
+            
+            <div class="grid">
+                <!-- TikTok -->
+                <div class="item">
+                    <img src="images/tiktok.png" alt="TikTok" class="logo-platform">
+                    <div class="item-content">
+                        <img src="images/250619-modelpress-1935542241025736933-1.jpg" alt="TikTok Preview" class="preview">
+                        <div class="bottom-info">
+                            <a href="https://www.tiktok.com/@username" target="_blank" class="info-link">Lihat Profil</a>
+                            <a href="https://www.youtube.com/watch?v=cnqksSjwS2I&list=PLzt0WdHR1Z3kqHF5fghz7A-9_6BCXBcUK&index=4" target="_blank" class="button">Masuk</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Instagram -->
+                <div class="item">
+                    <img src="images/instagram.png" alt="Instagram" class="logo-platform">
+                    <div class="item-content">
+                        <img src="images/ig-profile.jpg" alt="Instagram Preview" class="preview">
+                        <div class="bottom-info">
+                            <a href="https://www.instagram.com/username" target="_blank" class="info-link">Lihat Profil</a>
+                            <a href="https://www.instagram.com/username" target="_blank" class="button">Masuk</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- YouTube -->
+                <div class="item">
+                    <img src="images/youtube.png" alt="YouTube" class="logo-platform">
+                    <div class="item-content">
+                        <img src="images/yt-profile.jpg" alt="YouTube Preview" class="preview">
+                        <div class="bottom-info">
+                            <a href="https://www.youtube.com/@username" target="_blank" class="info-link">Lihat Channel</a>
+                            <a href="https://www.youtube.com/@username" target="_blank" class="button">Masuk</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tentang Saya-->
+     <section id="tentang-saya">
+        <div class="wrapper">
+            <h4>Tentang Saya</h4>
+            <p>Kita adalah Media Kampus, yang mewadahi seluruh kreativitas anda</p>
+            <div class="grid">
+                <div class="foto"><img src="images/logo.png" alt=""></div>
+                <div class="desc">
+                    <p>deskripsi dari SBETV</p>
+                    <p>lainnya dari SBETV</p>
+                </div>
+            </div>
+        </div>
+     </section>
+
+    <!--Carousel-->
+    <section id="kegiatan">
+        <h2>Kegiatan SBETV</h2>
+        <div class="carousel-container" id="carousel">
+            <button class="carousel-btn prev" id="prevBtn">&#10094;</button>
+            <div class="carousel-track" id="track">
+                <div class="carousel-slide"><img src="https://picsum.photos/id/1015/600/400" alt=""></div>
+                <div class="carousel-slide"><img src="https://picsum.photos/id/1016/600/400" alt=""></div>
+                <div class="carousel-slide"><img src="https://picsum.photos/id/1018/600/400" alt=""></div>
+                <div class="carousel-slide"><img src="https://picsum.photos/id/1020/600/400" alt=""></div>
+                <div class="carousel-slide"><img src="https://picsum.photos/id/1024/600/400" alt=""></div>
+            </div>
+            <button class="carousel-btn next" id="nextBtn">&#10095;</button>
+        </div>
+
+        <!-- Panggil JS -->
+        <script src="js/carousel.js"></script>
+    </section>
+</body>
+</html>
